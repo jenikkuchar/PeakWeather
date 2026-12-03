@@ -104,7 +104,7 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "03.12.2026 21:10",
+    "time": "03.12.2026 21:15",
     "temperature": -1.5,
     "humidity": 88.0,
     "precipitation": null,
@@ -121,7 +121,7 @@
   {
     "code": "ondrejnik",
     "peak": "Ondřejník",
-    "time": "03.12.2026 20:44",
+    "time": "03.12.2026 21:15",
     "temperature": 24.0,
     "humidity": 40.0,
     "precipitation": null,
@@ -138,12 +138,12 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "03.12.2026 21:10",
+    "time": "03.12.2026 21:15",
     "temperature": -0.8,
     "humidity": 100.0,
     "precipitation": null,
-    "wind": 5.9,
-    "wind_gust": 7.5,
+    "wind": 5.6,
+    "wind_gust": 7.6,
     "wind_direction": 42.0,
     "wind_level": "breeze",
     "sunshine": null,
