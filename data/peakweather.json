@@ -51,6 +51,23 @@
     "preview_url": "https://www.chmi.cz/w/b1zlin01-zlin"
   },
   {
+    "code": "velky_javornik",
+    "peak": "Velký Javorník",
+    "time": "03.12.2026 13:10",
+    "temperature": 0.0,
+    "humidity": null,
+    "precipitation": 0.0,
+    "wind": null,
+    "wind_gust": null,
+    "wind_direction": null,
+    "wind_level": null,
+    "sunshine": null,
+    "cloud_cover": null,
+    "condition": null,
+    "details": null,
+    "preview_url": "https://www.pod.cz/portal/Srazky/cz/smartphone/Mereni.aspx?id=300280087&oid=1&fbclid=IwAR3c3Y3EBUDnVefCKkFU4rPv0CVcyR65ArHBsZZnnSwF6EbSevK5-FiMfWk"
+  },
+  {
     "code": "lysa_hora",
     "peak": "Lysá hora",
     "time": "03.12.2026 13:20",
@@ -87,9 +104,9 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "03.12.2026 13:28",
+    "time": "03.12.2026 13:35",
     "temperature": -3.9,
-    "humidity": 77.0,
+    "humidity": 78.0,
     "precipitation": null,
     "wind": 0.0,
     "wind_gust": 0.0,
@@ -121,12 +138,12 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "03.12.2026 13:31",
-    "temperature": 0.4,
+    "time": "03.12.2026 13:35",
+    "temperature": 0.2,
     "humidity": 100.0,
     "precipitation": null,
-    "wind": 6.8,
-    "wind_gust": 8.5,
+    "wind": 7.0,
+    "wind_gust": 9.2,
     "wind_direction": 40.0,
     "wind_level": "breeze",
     "sunshine": null,
@@ -134,22 +151,5 @@
     "condition": "fog",
     "details": null,
     "preview_url": "https://pgsonda.cz/velkylopenik/"
-  },
-  {
-    "code": "velky_javornik",
-    "peak": "Velký Javorník",
-    "time": "03.12.2026 13:31",
-    "temperature": null,
-    "humidity": null,
-    "precipitation": null,
-    "wind": null,
-    "wind_gust": null,
-    "wind_direction": null,
-    "wind_level": null,
-    "sunshine": null,
-    "cloud_cover": null,
-    "condition": null,
-    "details": null,
-    "preview_url": "https://www.pod.cz/portal/Srazky/cz/smartphone/Mereni.aspx?id=300280087&oid=1&fbclid=IwAR3c3Y3EBUDnVefCKkFU4rPv0CVcyR65ArHBsZZnnSwF6EbSevK5-FiMfWk"
   }
 ]
