@@ -104,7 +104,7 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "06.12.2026 07:50",
+    "time": "06.12.2026 07:55",
     "temperature": -2.1,
     "humidity": 91.0,
     "precipitation": null,
@@ -138,8 +138,8 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "06.12.2026 07:50",
-    "temperature": -4.0,
+    "time": "06.12.2026 07:55",
+    "temperature": -4.2,
     "humidity": 100.0,
     "precipitation": null,
     "wind": 3.5,
