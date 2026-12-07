@@ -104,7 +104,7 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "07.12.2026 21:01",
+    "time": "07.12.2026 21:04",
     "temperature": -7.4,
     "humidity": 90.0,
     "precipitation": null,
@@ -138,17 +138,17 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "07.12.2026 21:00",
+    "time": "07.12.2026 21:04",
     "temperature": -3.2,
-    "humidity": 89.0,
+    "humidity": 100.0,
     "precipitation": null,
     "wind": 3.2,
-    "wind_gust": 3.7,
-    "wind_direction": 284.0,
+    "wind_gust": 3.4,
+    "wind_direction": 278.0,
     "wind_level": "breeze",
     "sunshine": null,
     "cloud_cover": null,
-    "condition": null,
+    "condition": "fog",
     "details": null,
     "preview_url": "https://pgsonda.cz/velkylopenik/"
   }
