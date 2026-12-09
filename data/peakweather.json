@@ -87,9 +87,9 @@
   {
     "code": "pustevny",
     "peak": "Pustevny",
-    "time": "09.12.2026 07:20",
+    "time": "09.12.2026 07:30",
     "temperature": -7.6,
-    "humidity": 97.3,
+    "humidity": 97.2,
     "precipitation": null,
     "wind": null,
     "wind_gust": null,
@@ -104,8 +104,8 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "09.12.2026 07:23",
-    "temperature": -6.0,
+    "time": "09.12.2026 07:30",
+    "temperature": -5.9,
     "humidity": 91.0,
     "precipitation": null,
     "wind": 0.0,
@@ -121,7 +121,7 @@
   {
     "code": "ondrejnik",
     "peak": "Ondřejník",
-    "time": "09.12.2026 07:07",
+    "time": "09.12.2026 07:28",
     "temperature": 24.0,
     "humidity": 40.0,
     "precipitation": null,
@@ -138,8 +138,8 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "09.12.2026 07:25",
-    "temperature": -6.2,
+    "time": "09.12.2026 07:30",
+    "temperature": -6.1,
     "humidity": 100.0,
     "precipitation": null,
     "wind": 0.0,
