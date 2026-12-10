@@ -53,7 +53,7 @@
   {
     "code": "velky_javornik",
     "peak": "Velký Javorník",
-    "time": "10.12.2026 09:40",
+    "time": "10.12.2026 10:00",
     "temperature": -1.0,
     "humidity": null,
     "precipitation": 0.0,
@@ -104,7 +104,7 @@
   {
     "code": "cerna_hora",
     "peak": "Černá hora",
-    "time": "10.12.2026 10:10",
+    "time": "10.12.2026 10:14",
     "temperature": -1.1,
     "humidity": 93.0,
     "precipitation": null,
@@ -138,7 +138,7 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "10.12.2026 10:10",
+    "time": "10.12.2026 10:16",
     "temperature": -1.6,
     "humidity": 100.0,
     "precipitation": null,
