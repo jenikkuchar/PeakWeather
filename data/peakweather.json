@@ -102,6 +102,23 @@
     "preview_url": "https://pustevny.cz/pocasi/"
   },
   {
+    "code": "cerna_hora",
+    "peak": "Černá hora",
+    "time": "10.12.2026 21:15",
+    "temperature": 0.3,
+    "humidity": 94.0,
+    "precipitation": null,
+    "wind": 5.4,
+    "wind_gust": 7.7,
+    "wind_direction": 228.0,
+    "wind_level": "breeze",
+    "sunshine": null,
+    "cloud_cover": null,
+    "condition": null,
+    "details": null,
+    "preview_url": "https://pgsonda.cz/cernabeskydy/"
+  },
+  {
     "code": "ondrejnik",
     "peak": "Ondřejník",
     "time": "10.12.2026 20:57",
@@ -121,12 +138,12 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "10.12.2026 21:10",
-    "temperature": -0.5,
+    "time": "10.12.2026 21:15",
+    "temperature": -0.6,
     "humidity": 100.0,
     "precipitation": null,
-    "wind": 6.4,
-    "wind_gust": 9.6,
+    "wind": 6.1,
+    "wind_gust": 7.3,
     "wind_direction": 236.0,
     "wind_level": "breeze",
     "sunshine": null,
@@ -134,22 +151,5 @@
     "condition": "fog",
     "details": null,
     "preview_url": "https://pgsonda.cz/velkylopenik/"
-  },
-  {
-    "code": "cerna_hora",
-    "peak": "Černá hora",
-    "time": "10.12.2026 21:11",
-    "temperature": null,
-    "humidity": null,
-    "precipitation": null,
-    "wind": null,
-    "wind_gust": null,
-    "wind_direction": null,
-    "wind_level": null,
-    "sunshine": null,
-    "cloud_cover": null,
-    "condition": null,
-    "details": null,
-    "preview_url": "https://pgsonda.cz/cernabeskydy/"
   }
 ]
