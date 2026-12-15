@@ -53,10 +53,10 @@
   {
     "code": "velky_javornik",
     "peak": "Velký Javorník",
-    "time": "15.12.2026 08:10",
+    "time": "15.12.2026 08:30",
     "temperature": -3.0,
     "humidity": null,
-    "precipitation": 0.1,
+    "precipitation": 0.3,
     "wind": null,
     "wind_gust": null,
     "wind_direction": null,
