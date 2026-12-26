@@ -121,7 +121,7 @@
   {
     "code": "ondrejnik",
     "peak": "Ondřejník",
-    "time": "26.12.2026 11:02",
+    "time": "26.12.2026 11:23",
     "temperature": 24.0,
     "humidity": 40.0,
     "precipitation": null,
@@ -138,8 +138,8 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "26.12.2026 11:21",
-    "temperature": -0.7,
+    "time": "26.12.2026 11:25",
+    "temperature": -0.8,
     "humidity": 100.0,
     "precipitation": null,
     "wind": 0.0,
