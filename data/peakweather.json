@@ -70,19 +70,19 @@
   {
     "code": "lysa_hora",
     "peak": "Lysá hora",
-    "time": "26.12.2026 06:20",
+    "time": "26.12.2026 06:00",
     "temperature": -2.8,
-    "humidity": 92.0,
-    "precipitation": 0.0,
-    "wind": 6.8,
-    "wind_gust": 9.5,
-    "wind_direction": 10.0,
+    "humidity": 93.0,
+    "precipitation": null,
+    "wind": 7.0,
+    "wind_gust": 9.8,
+    "wind_direction": null,
     "wind_level": "breeze",
-    "sunshine": 0.0,
+    "sunshine": null,
     "cloud_cover": null,
     "condition": null,
     "details": null,
-    "preview_url": "https://www.chmi.cz/w/o1lysa01-lysa-hora"
+    "preview_url": "https://www.lysahora.cz/pocasi.phtml"
   },
   {
     "code": "pustevny",
@@ -138,7 +138,7 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "26.12.2026 06:30",
+    "time": "26.12.2026 06:35",
     "temperature": -2.4,
     "humidity": 100.0,
     "precipitation": null,
