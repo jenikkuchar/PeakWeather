@@ -53,8 +53,8 @@
   {
     "code": "velky_javornik",
     "peak": "Velký Javorník",
-    "time": "26.12.2026 12:10",
-    "temperature": 0.0,
+    "time": "26.12.2026 12:30",
+    "temperature": -1.0,
     "humidity": null,
     "precipitation": 0.0,
     "wind": null,
@@ -138,8 +138,8 @@
   {
     "code": "velky_lopenik",
     "peak": "Velký Lopeník",
-    "time": "26.12.2026 12:40",
-    "temperature": -0.3,
+    "time": "26.12.2026 12:45",
+    "temperature": -0.2,
     "humidity": 100.0,
     "precipitation": null,
     "wind": 0.0,
